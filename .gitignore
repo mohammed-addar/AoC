@@ -1,0 +1,18 @@
+# Compiled binaries & build artifacts
+a.out
+*.o
+*.out
+2025/warmup
+2025/day*
+2026/day*
+!2025/*.c
+!2025/*.sample
+!2026/*.c
+!2026/*.sample
+
+# Keep personal puzzle inputs out of git (AoC policy)
+*.in
+input.txt
+
+# clangd / editor cache
+.cache/
